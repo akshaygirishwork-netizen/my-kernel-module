@@ -1,0 +1,1 @@
+savedcmd_/home/akshay/akshay/kernal/mymodule/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/akshay/akshay/kernal/mymodule/Module.symvers -T /home/akshay/akshay/kernal/mymodule/modules.order -i Module.symvers -e 

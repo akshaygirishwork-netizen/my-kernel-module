@@ -1,0 +1,1 @@
+savedcmd_/home/akshay/akshay/kernal/mymodule/hello.mod := printf '%s\n'   hello.o | awk '!x[$$0]++ { print("/home/akshay/akshay/kernal/mymodule/"$$0) }' > /home/akshay/akshay/kernal/mymodule/hello.mod

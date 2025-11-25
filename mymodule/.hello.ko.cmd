@@ -1,0 +1,1 @@
+savedcmd_/home/akshay/akshay/kernal/mymodule/hello.ko := ld -r -m elf_x86_64 -z noexecstack --build-id=sha1  -T scripts/module.lds -o /home/akshay/akshay/kernal/mymodule/hello.ko /home/akshay/akshay/kernal/mymodule/hello.o /home/akshay/akshay/kernal/mymodule/hello.mod.o
